@@ -223,6 +223,7 @@ A curated, comprehensive list of awesome AI coding tools, autonomous agents, AI-
 - [Terax AI](https://github.com/crynta/terax-ai) → AI-Native IDEs & Cloud Workspaces
 - [CodexBar](https://github.com/steipete/CodexBar) → AI Coding Extensions & Plugins
 - [Archify](https://github.com/tt-a1i/archify) → Custom Agent Skills & Plugins
+| 🟢 **[lidnight-claude-plugin](https://github.com/whereisdw/lidnight-claude-plugin)** <br> [![Stars](https://img.shields.io/github/stars/whereisdw/lidnight-claude-plugin?style=flat-square&label=%E2%98%85)](https://github.com/whereisdw/lidnight-claude-plugin) | Dawon Labs | Companion macOS menu bar app and MIT Claude Code plugin for Apple Silicon (macOS 13+) that keeps MacBooks awake with the lid closed during long AI agent runs, enforces 10% battery and 45°C thermal cutoffs, auto-sleeps 10 minutes after completion, and relays encrypted approval prompts. | Claude Code / Codex / macOS |
 - [Claude HUD](https://github.com/jarrodwatts/claude-hud) → Custom Agent Skills & Plugins
 - [Claude Mem](https://github.com/thedotmack/claude-mem) → Custom Agent Skills & Plugins
 - [Stitch Skills](https://github.com/google-labs-code/stitch-skills) → Custom Agent Skills & Plugins
